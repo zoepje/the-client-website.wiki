@@ -1,4 +1,3 @@
-# Feedback
 ## Schetsen
 Je hebt goed verschillende ideeën uit geschetst. Alle schetsen zien er goed uit. Goed gebruik gemaakt van echte content in de schetsen het is daardoor duidelijk wat er uiteindelijk op de website komt te staan.
 
