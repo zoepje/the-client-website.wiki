@@ -7,5 +7,6 @@ Inhoud:
 * [Bouwen](https://github.com/zoepje/the-client-website/wiki/3.-Bouwen)
 * [Integreren](https://github.com/zoepje/the-client-website/wiki/4.-Integreren)
 * [Testen](https://github.com/zoepje/the-client-website/wiki/5.-Testen)
+* [Review opdrachtgever](https://github.com/zoepje/the-client-website/wiki/6.-Review-opdrachtgever)
 
 
